@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Alexandra 👋
 
-<!--
-**alexandra-kats/alexandra-kats** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓I'm on a journey to become a professional developer, teaching myself computer science from zero.
 
-Here are some ideas to get you started:
+## 💻What I'm working on
+- Following a complete CS curriculum (1.500+ hours)
+- Building projects in Python, Java and web technologies
+- Solving algorithm challenges daily
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+  -----
+
+  💡" The expert in anything was once a beginner."
